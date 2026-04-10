@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>ATM Machine</h2>
+
+<input type="text" id="account" placeholder="Account Number"><br><br>
+<input type="password" id="pin" placeholder="PIN"><br><br>
+
+<button onclick="login()">Login</button>
+
+<div id="menu" style="display:none;">
+    <h3>ATM Menu</h3>
+
+    <button onclick="checkBalance()">Check Balance</button>
+    <button onclick="deposit()">Deposit</button>
+    <button onclick="withdraw()">Withdraw</button>
+</div>
+
+<p id="output"></p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
